@@ -1,19 +1,87 @@
-# Global Trends in Breast Cancer Mortality Among Women
+# Global Trends in Maternal Mortality and Priority Areas for Maternal Health Investment
+
 ## Business Problem
-Breast cancer remains one of the leading causes of cancer-related deaths among women worldwide. Public health organizations must decide where limited screening, awareness, and treatment resources should be allocated to reduce mortality rates.
 
-## Stakeholder
-World Health Organization (WHO), national public health agencies, and non-governmental health organizations involved in cancer prevention and treatment.
+Maternal mortality remains a major public health challenge in many countries. Despite progress in maternal healthcare, significant differences in maternal mortality ratios persist across countries and regions. Public health organisations need evidence-based insights to identify high-risk countries, evaluate trends over time, and prioritise maternal health interventions where they are needed most.
 
-## Decision to be Informed
-Which countries should receive increased investment in breast cancer screening, early detection programs, and treatment resources based on mortality trends?
+## Key Findings
 
-## Analytical Questions
-How have breast cancer mortality rates changed over time?
-Which countries have the highest breast cancer mortality rates?
-Which countries have experienced the greatest improvements in mortality rates?
-Are mortality rates significantly different between earlier and recent years?
-Which countries should be prioritized for public health interventions?
+To be completed after analysis.
 
-## Success Criteria
-The project will successfully identify mortality trends, high-risk countries, and evidence-based recommendations for prioritizing public health resources.
+This section will summarise:
+- Countries with the highest maternal mortality ratios.
+- Regions showing the greatest improvement.
+- Trends observed over time.
+- Priority areas for maternal health investment.
+
+## Tools
+
+- Python
+- Pandas
+- NumPy
+- SQLite
+- Matplotlib
+- Seaborn
+- SciPy
+- Jupyter Notebook
+- Looker Studio
+- GitHub
+
+## Repository Structure
+
+```text
+data/
+├── README.md
+└── maternal-mortality.csv
+
+notebooks/
+├── 01_cleaning.ipynb
+├── 02_eda.ipynb
+└── 03_analysis.ipynb
+
+src/
+└── cleaning.py
+
+sql/
+└── queries.sql
+
+reports/
+├── executive_summary.md
+├── stakeholder_summary.xlsx
+├── dashboard.png
+└── slides.pdf
+
+requirements.txt
+README.md
+```
+
+## How to Run
+
+1. Clone the repository.
+
+2. Install dependencies:
+
+pip install -r requirements.txt
+
+3. Run the notebooks in the following order:
+
+- notebooks/01_cleaning.ipynb
+- notebooks/02_eda.ipynb
+- notebooks/03_analysis.ipynb
+
+4. Review the outputs in the reports folder.
+
+## Dashboard Link
+
+To be added after dashboard creation.
+
+## Author Details
+
+**Michelle Wambura Banda**
+
+Bachelor of Technology in Medical Engineering
+
+Technical University of Mombasa
+
+Track C: Public Health Analytics
+
