@@ -3,6 +3,4 @@ numpy
 matplotlib
 seaborn
 scipy
-plotly
 openpyxl
-jupyter
