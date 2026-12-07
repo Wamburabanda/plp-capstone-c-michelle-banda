@@ -1,87 +1,49 @@
-# Global Trends in Maternal Mortality and Priority Areas for Maternal Health Investment
+# Global Maternal Mortality Analysis
 
 ## Business Problem
 
-Maternal mortality remains a major public health challenge in many countries. Despite progress in maternal healthcare, significant differences in maternal mortality ratios persist across countries and regions. Public health organisations need evidence-based insights to identify high-risk countries, evaluate trends over time, and prioritise maternal health interventions where they are needed most.
+Maternal mortality remains a major public-health challenge in many parts of the world. Public-health decision-makers need evidence on where mortality remains highest and where resources should be prioritised.
 
 ## Key Findings
 
-To be completed after analysis.
-
-This section will summarise:
-- Countries with the highest maternal mortality ratios.
-- Regions showing the greatest improvement.
-- Trends observed over time.
-- Priority areas for maternal health investment.
+- Maternal mortality varies substantially across countries.
+- Significant regional disparities exist.
+- Some countries continue to experience critical maternal-health challenges.
+- Global maternal mortality has generally improved over time.
 
 ## Tools
 
 - Python
 - Pandas
-- NumPy
 - SQLite
-- Matplotlib
+- SQL
 - Seaborn
+- Matplotlib
 - SciPy
-- Jupyter Notebook
 - Looker Studio
-- GitHub
 
 ## Repository Structure
 
-```text
 data/
-├── README.md
-└── maternal-mortality.csv
-
-notebooks/
-├── 01_cleaning.ipynb
-├── 02_eda.ipynb
-└── 03_analysis.ipynb
-
 src/
-└── cleaning.py
-
+notebooks/
 sql/
-└── queries.sql
-
 reports/
-├── executive_summary.md
-├── stakeholder_summary.xlsx
-├── dashboard.png
-└── slides.pdf
-
-requirements.txt
-README.md
-```
 
 ## How to Run
 
-1. Clone the repository.
-
-2. Install dependencies:
-
-pip install -r requirements.txt
-
-3. Run the notebooks in the following order:
-
-- notebooks/01_cleaning.ipynb
-- notebooks/02_eda.ipynb
-- notebooks/03_analysis.ipynb
-
-4. Review the outputs in the reports folder.
+1. Run notebooks/01_cleaning.ipynb.
+2. Run notebooks/02_eda.ipynb.
+3. Run notebooks/03_analysis.ipynb.
+4. Open the dashboard or visual report.
 
 ## Dashboard Link
 
-To be added after dashboard creation.
+Paste your Looker Studio URL here.
 
-## Author Details
+## Author
 
-**Michelle Wambura Banda**
-
-Bachelor of Technology in Medical Engineering
-
-Technical University of Mombasa
-
-Track C: Public Health Analytics
+Michelle Wambura Banda
+Data Analytics
+Power Learn Project Africa
 
