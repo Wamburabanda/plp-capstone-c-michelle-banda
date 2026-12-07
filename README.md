@@ -64,11 +64,34 @@ plp-capstone-c-michelle-wambura-banda
 - **README.md**: Project overview, methodology, findings, dashboard link, and setup instructions.
 
 ## How to Run
+## How to Run
 
-1. Run notebooks/01_cleaning.ipynb.
-2. Run notebooks/02_eda.ipynb.
-3. Run notebooks/03_analysis.ipynb.
-4. Open the dashboard.
+1. Clone the repository.
+
+```bash
+git clone https://github.com/Wamburabanda/plp-capstone-c-michelle-banda.git
+```
+
+2. Navigate into the project directory.
+
+```bash
+cd plp-capstone-c-michelle-banda
+```
+
+3. Install dependencies.
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the notebooks in the following order:
+
+- notebooks/01_cleaning.ipynb
+- notebooks/02_eda.ipynb
+- notebooks/03_analysis.ipynb
+
+5. Open the dashboard using the link provided below.
+
 
 ## Dashboard Link
 
