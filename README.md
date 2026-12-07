@@ -24,26 +24,61 @@ Maternal mortality remains a major public-health challenge in many parts of the 
 
 ## Repository Structure
 
-data/
-src/
-notebooks/
-sql/
-reports/
+```text
+plp-capstone-c-michelle-wambura-banda
+
+│
+├── README.md
+├── requirements.txt
+│
+├── data/
+│   ├── maternal-mortality.csv
+│   └── README.md
+│
+├── src/
+│   └── cleaning.py
+│
+├── notebooks/
+│   ├── 01_cleaning.ipynb
+│   ├── 02_eda.ipynb
+│   └── 03_analysis.ipynb
+│
+├── sql/
+│   └── queries.sql
+│
+└── reports/
+    ├── executive_summary.md
+    ├── dashboard.png
+    ├── stakeholder_summary.xlsx
+    └── slides.pdf
+```
+
+### Folder Descriptions
+
+- **data/**: Raw dataset, data documentation, source information, licence details, and ethics statement.
+- **src/**: Reusable Python functions used for cleaning and preprocessing.
+- **notebooks/**: Jupyter notebooks covering data cleaning, exploratory data analysis, SQL analysis, KPIs, and statistical testing.
+- **sql/**: SQL queries used to answer analytical questions.
+- **reports/**: Executive summary, dashboard screenshot, stakeholder-friendly Excel summary, and presentation slides.
+- **requirements.txt**: Python libraries required to run the project.
+- **README.md**: Project overview, methodology, findings, dashboard link, and setup instructions.
 
 ## How to Run
 
 1. Run notebooks/01_cleaning.ipynb.
 2. Run notebooks/02_eda.ipynb.
 3. Run notebooks/03_analysis.ipynb.
-4. Open the dashboard or visual report.
+4. Open the dashboard.
 
 ## Dashboard Link
 
-Paste your Looker Studio URL here.
+https://datastudio.google.com/reporting/6489a085-2bdd-4da7-80ac-611c6f84e06a
 
 ## Author
 
 Michelle Wambura Banda
+
 Data Analytics
+
 Power Learn Project Africa
 
