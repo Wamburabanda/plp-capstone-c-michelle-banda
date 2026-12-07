@@ -1,0 +1,70 @@
+-- Query 1
+-- Business Question:
+-- Which countries have the highest average maternal mortality?
+
+SELECT
+Entity,
+AVG([Maternal mortality ratio]) AS average_ratio
+FROM maternal_mortality
+GROUP BY Entity
+ORDER BY average_ratio DESC
+LIMIT 10;
+
+
+-- Query 2
+-- Business Question:
+-- Which regions have the highest maternal mortality?
+
+SELECT
+[World region according to OWID] AS region,
+AVG([Maternal mortality ratio]) AS avg_ratio
+FROM maternal_mortality
+GROUP BY region
+ORDER BY avg_ratio DESC;
+
+
+-- Query 3
+-- Business Question:
+-- Which countries have mortality above the global average?
+
+SELECT
+Entity,
+AVG([Maternal mortality ratio]) AS avg_ratio
+FROM maternal_mortality
+GROUP BY Entity
+HAVING avg_ratio >
+(
+    SELECT AVG([Maternal mortality ratio])
+    FROM maternal_mortality
+)
+ORDER BY avg_ratio DESC;
+
+
+-- Query 4
+-- Business Question:
+-- Which regions have an average mortality above 200?
+
+SELECT
+[World region according to OWID] AS region,
+AVG([Maternal mortality ratio]) AS avg_ratio
+FROM maternal_mortality
+GROUP BY region
+HAVING avg_ratio > 200;
+
+
+-- Query 5
+-- Business Question:
+-- Rank countries by mortality levels.
+-- Window Function
+
+SELECT
+Entity,
+AVG([Maternal mortality ratio]) AS avg_ratio,
+
+RANK() OVER (
+ORDER BY AVG([Maternal mortality ratio]) DESC
+) AS mortality_rank
+
+FROM maternal_mortality
+
+GROUP BY Entity;
